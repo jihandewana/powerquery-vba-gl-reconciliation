@@ -1,0 +1,6 @@
+# Local Excel working files & generated audit exports
+*.xlsm
+*.xlsb
+Exports/
+~$*
+*.csv
