@@ -4,3 +4,8 @@
 Exports/
 ~$*
 *.csv
+
+# Optional Windows / Office noise
+Thumbs.db
+desktop.ini
+*.tmp
