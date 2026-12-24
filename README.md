@@ -1,6 +1,6 @@
 # GL & AP Reconciliation Engine
 
-Excel workbook using Power Query (M) and VBA to match General Ledger entries against Accounts Payable invoices, built on the Kaggle dataset `tundesundayadebayo/corporate-finance-fp-and-a-and-general-ledger-dataset-`. Data period covered: January 2025 – October 2026.
+Excel workbook using Power Query (M) and VBA to match General Ledger entries against Accounts Payable invoices, built on the Kaggle dataset [`tundesundayadebayo/corporate-finance-fp-and-a-and-general-ledger-dataset-`](https://www.kaggle.com/datasets/tundesundayadebayo/corporate-finance-fp-and-a-and-general-ledger-dataset). Data period covered: January 2025 – October 2026.
 
 Month-end AP tie-outs usually fall apart in two places: duplicate rows when a journal entry spans multiple lines, and noisy exception lists full of non-AP postings. Here, GL lines roll up to `journal_entry_id` in `pq_gl_by_je` before a full outer join against `pq_ap_base` inside `pq_recon_engine`. Rows that don't belong in AP (payroll, for example) get bucketed as scope exclusions instead of looking like broken invoices.
 
